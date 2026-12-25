@@ -3,10 +3,10 @@ Official Android downloads for Paper Dust
 
 ## 最新安卓安装包
 
-**1.0.7（版本码 18）· 2026-12-09 更新**
+[下载最新版 APK（GitHub 发布页）](https://github.com/Reciu7880/paperdust-android-releases/releases/latest)
 
-修复舆图触摸点选。点墨点或地点名即可行路或预览路线，拖动查看地图时不会误触行走。
+进入最新发布页，在 Assets（资源）中下载 `PaperDust-Android.apk`。如需校验文件完整性，请下载同一发布页中的 `PaperDust-Android.apk.sha256`。
 
-[1.0.7 发布页](https://github.com/Reciu7880/paperdust-android-releases/releases/tag/paperdust-release-v1.0.7) · [下载最新版 APK](https://github.com/Reciu7880/paperdust-android-releases/releases/download/paperdust-release-v1.0.7/PaperDust-Android.apk) · [SHA-256](https://github.com/Reciu7880/paperdust-android-releases/releases/download/paperdust-release-v1.0.7/PaperDust-Android.apk.sha256)
+具体版本号、更新内容及安装说明以最新发布页为准。
 
-本次签名安装包为 `PaperDust-Android.apk`。同页带 `previous` 的文件是上一版备份。
+[历史版本](https://github.com/Reciu7880/paperdust-android-releases/releases)
